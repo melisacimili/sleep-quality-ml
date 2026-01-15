@@ -1,11 +1,10 @@
 ## Sleep Quality Prediction Using Machine Learning
 
-**Author:** Melisa Ceren ??imili
+**Author:** Melisa Ceren Cimili
 **Methodology**: CRISP-DM
 **Tools:** Python, Pandas, Scikit-learn
 
-This project applies the CRISP-DM methodology to predict sleep quality using
-Random Forest regression models.
+This project applies the CRISP-DM methodology to predict sleep quality using Random Forest regression models.
 
 ### Workflow
 - Business Understanding
@@ -20,7 +19,7 @@ Random Forest regression models.
 - Revised Random Forest (feature refinement)
 
 ### Evaluation Metrics
-- R?? Score
+- R^2 Score
 - Mean Squared Error (MSE)
 - 5-Fold Cross-Validation
 
@@ -28,3 +27,4 @@ Random Forest regression models.
 ```bash
 pip install -r requirements.txt
 jupyter notebook
+
